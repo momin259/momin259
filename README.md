@@ -2,22 +2,21 @@
 
 # 👋 Hi, I'm Abdul Momin
 
-### 📊 BS Accounting & Finance Student | 💳 Aspiring FinTech Professional | 💻 Computer Science Background
+### 📊 BS Accounting & Finance @ FAST NUCES | 🤖 Aspiring AI Professional | 💻 Computer Science Background
 
-<img src="https://readme-typing-svg.herokuapp.com?size=22&duration=3000&color=0077B5&center=true&vCenter=true&width=900&lines=BS+Accounting+%26+Finance+Student+%7C+FAST+NUCES;Aspiring+Financial+Technology+Professional;Computer+Science+%26+Business+Background;Community+Volunteer+%7C+Public+Speaker;Finance+%2B+Technology+%2B+Innovation" alt="Typing Animation" />
+<img src="https://readme-typing-svg.herokuapp.com?size=22&duration=3000&color=0077B5&center=true&vCenter=true&width=950&lines=BS+Accounting+%26+Finance+Student+%7C+FAST+NUCES;Aspiring+Artificial+Intelligence+Professional;Future+MS+Artificial+Intelligence+Applicant+%7C+USA;Computer+Science+%26+Business+Background;Building+Skills+in+AI+%7C+Data+%7C+Technology" alt="Typing Animation" />
 
 <br><br>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Student-FAST%20NUCES-0057A8?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Degree-Accounting%20%26%20Finance-success?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Career%20Interest-FinTech-blueviolet?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Goal-Artificial%20Intelligence-blueviolet?style=for-the-badge" />
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Future%20Goal-MS%20AI%20in%20USA-red?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Background-Computer%20Science-3776AB?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Experience-Community%20Service-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Skill-Public%20Speaking-red?style=for-the-badge" />
 </p>
 
 </div>
@@ -28,36 +27,42 @@
 
 I am **Abdul Momin**, currently pursuing a **Bachelor of Science in Accounting and Finance at FAST NUCES Islamabad**.
 
-I am interested in building a career at the intersection of **finance and technology**, particularly in the growing field of **Financial Technology (FinTech)**.
+My long-term academic goal is to pursue a **Master's degree in Artificial Intelligence in the United States** and build a career in **Artificial Intelligence, Data Science, and emerging technologies**.
 
-Before starting my Accounting and Finance degree, I studied **Computer Science**, which provided me with exposure to computing and technology. My academic journey across technology and finance has strengthened my interest in understanding how technological innovation can contribute to modern financial services and businesses.
+Before starting my Accounting and Finance degree, I studied **Computer Science**, which developed my interest in computing and technology.
 
-Alongside academics, I have participated in **community service, volunteering, public speaking, student societies, and university activities**.
+I am currently working toward strengthening my foundation in:
 
-I believe in continuous learning, meaningful collaboration, and using knowledge to create positive impact.
+- 💻 Programming
+- 🐍 Python
+- 🧮 Mathematics
+- 📊 Statistics & Data Analysis
+- 🤖 Machine Learning
+- 🧠 Artificial Intelligence
+
+I use GitHub to document my **technical learning journey, programming practice, academic projects, data-analysis work, and future AI projects**.
+
+Alongside academics, I have experience in **community service, volunteering, public speaking, and student societies**.
 
 ---
 
-## 🎯 Career Focus
+# 🎯 My Career Path
 
 ```text
-Finance + Technology
+BS Accounting & Finance
         ↓
-      FinTech
+Programming & Mathematics
         ↓
- Financial Innovation
+Data Analysis & Statistics
         ↓
-Technology-Driven Financial Solutions
+Machine Learning
+        ↓
+Artificial Intelligence
+        ↓
+MS Artificial Intelligence — USA 🇺🇸
+        ↓
+AI / Data / Technology Career
 ```
-
-My long-term goal is to build a career combining:
-
-- 💰 Accounting
-- 📊 Finance
-- 💳 Financial Technology
-- 💻 Technology
-- 🚀 Business Innovation
-- 📈 Analytical Thinking
 
 ---
 
@@ -70,13 +75,12 @@ My long-term goal is to build a career combining:
 **August 2025 – Expected 2029**
 
 - Currently pursuing BS Accounting and Finance
-- 2 semesters completed
-- Building knowledge in accounting, finance, and business
-- Career interest in Financial Technology
+- Building foundations in accounting, finance, business, and quantitative subjects
+- Preparing for future graduate studies in Artificial Intelligence
 
 ---
 
-## 💻 Shaheed Zulfiqar Ali Bhutto Institute of Science and Technology
+## 💻 Shaheed Zulfiqar Ali Bhutto Institute of Science and Technology (SZABIST)
 
 ### Bachelor of Science in Computer Science
 
@@ -84,13 +88,13 @@ My long-term goal is to build a career combining:
 
 - Completed 3 semesters
 - Studied Computer Science and IT-related subjects
-- Developed an academic background in computing and technology
+- Developed an academic foundation in computing and technology
 
 ---
 
 ## 🧮 APSACS Fort Road Rawalpindi
 
-### College / Higher Secondary Education
+### Higher Secondary Education
 
 **2021 – 2023**
 
@@ -116,32 +120,168 @@ My long-term goal is to build a career combining:
 
 ---
 
+# 🤖 AI & Technology Interests
+
+<p>
+  <img src="https://img.shields.io/badge/Artificial%20Intelligence-AI-blueviolet?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Machine%20Learning-ML-orange?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Data%20Science-Data-blue?style=for-the-badge" />
+</p>
+
+- 🤖 Artificial Intelligence
+- 🧠 Machine Learning
+- 📊 Data Science
+- 📈 Data Analytics
+- 💻 Computer Science
+- 🧮 Mathematics for AI
+- 📉 Statistics
+- 🐍 Python
+- 💰 Finance
+- 🏦 AI in Finance
+- 🚀 Technology & Innovation
+
+---
+
+# 🛣️ AI Learning Roadmap
+
+```text
+Programming Fundamentals
+        ↓
+Python
+        ↓
+Mathematics & Statistics
+        ↓
+Data Analysis
+        ↓
+Machine Learning
+        ↓
+Deep Learning
+        ↓
+Artificial Intelligence
+        ↓
+AI Projects & Research
+        ↓
+MS Artificial Intelligence — USA 🇺🇸
+```
+
+---
+
+# 💻 Technical Development
+
+## 🐍 Programming
+
+<p>
+  <img src="https://img.shields.io/badge/Python-Learning-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+</p>
+
+### Current & Planned Development
+
+- Python fundamentals
+- Programming logic
+- Problem solving
+- Object-Oriented Programming
+- Data structures
+- Algorithms
+
+---
+
+## 📊 Data & Statistics
+
+<p>
+  <img src="https://img.shields.io/badge/Data%20Analysis-Learning-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Statistics-Learning-success?style=for-the-badge" />
+</p>
+
+### Learning Focus
+
+- Data cleaning
+- Exploratory data analysis
+- Statistical analysis
+- Data visualization
+- Business data analysis
+- Financial data analysis
+
+---
+
+## 🤖 Artificial Intelligence
+
+<p>
+  <img src="https://img.shields.io/badge/Machine%20Learning-Future%20Focus-orange?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Deep%20Learning-Future%20Focus-blueviolet?style=for-the-badge" />
+</p>
+
+### Future Learning Areas
+
+- Machine Learning
+- Supervised Learning
+- Unsupervised Learning
+- Regression
+- Classification
+- Neural Networks
+- Deep Learning
+- Natural Language Processing
+- Artificial Intelligence Applications
+
+---
+
+# 🧮 Mathematics for AI
+
+A strong mathematical foundation is an important part of my preparation for graduate study in Artificial Intelligence.
+
+```text
+Mathematics
+│
+├── Linear Algebra
+├── Calculus
+├── Probability
+├── Statistics
+├── Discrete Mathematics
+└── Optimization
+```
+
+---
+
+# 💰 Finance + Artificial Intelligence
+
+My Accounting and Finance background provides an opportunity to explore the intersection between **financial knowledge and Artificial Intelligence**.
+
+I am interested in exploring:
+
+- 📊 Financial Analytics
+- 🤖 AI in Finance
+- 📈 Predictive Modeling
+- 💳 Financial Technology
+- 🏦 Digital Banking
+- 📉 Risk Analysis
+- 🔍 Fraud Detection
+- 💼 Business Intelligence
+- 📊 Data-driven Financial Decision Making
+
+---
+
 # 💼 Experience
 
-## 🤝 The Citizens Foundation — Senior Volunteer & Public Speaker
+## 🤝 The Citizens Foundation (TCF)
 
-**2025**
+### Senior Volunteer & Public Speaker | 2025
 
-Worked as a **Senior Volunteer and Public Speaker** with The Citizens Foundation.
+My experience included:
 
-Through this experience, I developed exposure to:
-
-- 🤝 Community service
 - 🎤 Public speaking
+- 🤝 Community service
 - 👥 Team collaboration
-- 🌱 Volunteer activities
 - 🗣️ Communication
+- 🌱 Volunteering
 - 🌍 Community engagement
 
 ---
 
 # 🏫 Societies & Activities
 
-## FAST NUCES
-
 <p>
   <img src="https://img.shields.io/badge/FCSS-Member-0057A8?style=for-the-badge" />
   <img src="https://img.shields.io/badge/NasCon-Member-purple?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/NUST%20NLF%205.0-Ambassador-orange?style=for-the-badge" />
 </p>
 
 - 🤝 Member — **FAST Community Service Society (FCSS)**
@@ -158,7 +298,7 @@ Recognized for volunteer contribution at **The Citizens Foundation**.
 
 ### 🎤 Debate Award — SZABIST
 
-Received recognition for participation in debating activities at **SZABIST**.
+Received recognition for debating activities at **SZABIST**.
 
 ### 🔬 Science Project Awards
 
@@ -170,89 +310,116 @@ Served as an **Ambassador for NUST NLF 5.0**.
 
 ---
 
-# 💡 Areas of Interest
+# 📌 Planned GitHub Projects
 
-<p>
-  <img src="https://img.shields.io/badge/Accounting-Finance-success?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/FinTech-Financial%20Technology-blueviolet?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Technology-Computer%20Science-3776AB?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Business-Innovation-orange?style=for-the-badge" />
-</p>
-
-- 💰 Accounting
-- 📊 Finance
-- 💳 Financial Technology
-- 💻 Computer Science
-- 📈 Business
-- 🚀 Innovation
-- 🌐 Technology in Finance
-- 🤝 Community Service
-- 🎤 Public Speaking
-
----
-
-# 🧠 Academic Journey
+## 🐍 Python Projects
 
 ```text
-2019 ─────────────── 2021
-        High School
-           Science
-             │
-             ▼
-2021 ─────────────── 2023
-          College
- Mathematics | Physics
-    Computer Science
-             │
-             ▼
-2024 ─────────────── 2025
-    BS Computer Science
-          SZABIST
-             │
-             ▼
-2025 ─────────────── 2029
- BS Accounting & Finance
-       FAST NUCES
-             │
-             ▼
-     💳 FINTECH CAREER
+Python Fundamentals
+Problem Solving
+Data Structures
+Algorithms
+Automation
+```
+
+## 📊 Data Analysis Projects
+
+```text
+Exploratory Data Analysis
+Data Cleaning
+Data Visualization
+Statistical Analysis
+Financial Data Analysis
+Business Data Analysis
+```
+
+## 🤖 Machine Learning Projects
+
+```text
+Regression
+Classification
+Clustering
+Predictive Modeling
+Feature Engineering
+Model Evaluation
+```
+
+## 💰 Finance + AI Projects
+
+```text
+Financial Data Analysis
+Stock Market Data Analysis
+Financial Forecasting
+Risk Prediction
+Fraud Detection
+Business Analytics
+AI Applications in Finance
 ```
 
 ---
 
-# 💻 Skills & Strengths
+# 🎯 Graduate Study Goal
 
-## 📊 Academic & Analytical
+<div align="center">
 
-<p>
-  <img src="https://img.shields.io/badge/Accounting-Learning-success?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Finance-Learning-blue?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/FinTech-Career%20Interest-blueviolet?style=for-the-badge" />
-</p>
+## 🇺🇸 MS Artificial Intelligence — USA
 
-- Accounting and Finance studies
-- Quantitative academic background
-- Analytical thinking
-- Business understanding
-- Financial Technology interest
+</div>
 
----
+My long-term academic objective is to pursue a **Master's degree in Artificial Intelligence in the United States**.
 
-## 💻 Technology Background
+During my undergraduate studies, I aim to strengthen my profile through:
 
-<p>
-  <img src="https://img.shields.io/badge/Computer%20Science-Academic%20Background-3776AB?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/IT-Academic%20Exposure-0078D4?style=for-the-badge" />
-</p>
-
-- Computer Science academic background
-- Computer and IT coursework
-- Technology awareness
-- Interest in technology-driven financial solutions
+- 📚 Strong academic performance
+- 🐍 Python programming
+- 🧮 Mathematics
+- 📊 Statistics
+- 📈 Data Analysis
+- 🤖 Machine Learning
+- 🧠 Artificial Intelligence
+- 📂 Technical projects
+- 🔬 Research exposure
+- 🏆 Relevant certifications and activities
+- 💻 A strong GitHub portfolio
 
 ---
 
-## 🗣️ Communication & Community
+# 🚀 My Journey
+
+```python
+profile = {
+    "name": "Abdul Momin",
+    "current_degree": "BS Accounting & Finance",
+    "university": "FAST NUCES Islamabad",
+    "previous_background": "Computer Science",
+
+    "learning": [
+        "Python",
+        "Mathematics",
+        "Statistics",
+        "Data Analysis",
+        "Machine Learning",
+        "Artificial Intelligence"
+    ],
+
+    "graduate_goal": "MS Artificial Intelligence",
+    "destination": "United States",
+
+    "career_interests": [
+        "Artificial Intelligence",
+        "Machine Learning",
+        "Data Science",
+        "AI in Finance",
+        "Technology"
+    ]
+}
+
+print("Building my path from Accounting & Finance to Artificial Intelligence.")
+```
+
+---
+
+# 🗣️ Communication & Leadership
 
 <p>
   <img src="https://img.shields.io/badge/Public%20Speaking-Experience-red?style=for-the-badge" />
@@ -260,60 +427,13 @@ Served as an **Ambassador for NUST NLF 5.0**.
   <img src="https://img.shields.io/badge/Teamwork-Collaboration-green?style=for-the-badge" />
 </p>
 
-- Public speaking
-- Debate
-- Volunteering
-- Community engagement
-- Team collaboration
-- Student society participation
-
----
-
-# 🚀 Currently Exploring
-
-```text
-📊 Accounting & Finance
-💳 Financial Technology
-🏦 Technology in Financial Services
-💻 Computer Science
-📈 Business & Finance
-🚀 Innovation
-🤝 Community Leadership
-🎤 Public Speaking
-```
-
----
-
-# 📌 Future Projects
-
-As I continue developing my academic and professional skills, I plan to use GitHub to document projects related to:
-
-### 📊 Finance
-
-```text
-Accounting Projects
-Finance Projects
-Financial Analysis
-Academic Case Studies
-```
-
-### 💳 FinTech
-
-```text
-Financial Technology
-Technology in Finance
-Digital Financial Solutions
-FinTech Case Studies
-```
-
-### 💻 Technology
-
-```text
-Computer Science Projects
-IT Projects
-Technology-Based Projects
-Academic Projects
-```
+- 🎤 Public Speaking
+- 🗣️ Communication
+- 🤝 Teamwork
+- 🌍 Community Engagement
+- 👥 Collaboration
+- 🎯 Responsibility
+- 🌱 Personal Development
 
 ---
 
@@ -322,11 +442,11 @@ Academic Projects
 <p align="center">
 
 <a href="mailto:mominpakistan005@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 
-<a href="YOUR_LINKEDIN_URL">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+<a href="https://www.linkedin.com/in/abdul-momin-063245216" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 
 </p>
@@ -336,64 +456,60 @@ Academic Projects
 # 🌟 Profile Highlights
 
 <p align="center">
-
-<img src="https://img.shields.io/badge/FAST%20NUCES-Accounting%20%26%20Finance-0057A8?style=for-the-badge" />
-
-<img src="https://img.shields.io/badge/Career%20Goal-FinTech-blueviolet?style=for-the-badge" />
-
-<img src="https://img.shields.io/badge/Background-Computer%20Science-3776AB?style=for-the-badge" />
-
+  <img src="https://img.shields.io/badge/FAST%20NUCES-Accounting%20%26%20Finance-0057A8?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Future-MS%20Artificial%20Intelligence-blueviolet?style=for-the-badge" />
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Goal-USA%20Graduate%20Study-red?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Background-Computer%20Science-3776AB?style=for-the-badge" />
+</p>
 
-<img src="https://img.shields.io/badge/TCF-Senior%20Volunteer-success?style=for-the-badge" />
-
-<img src="https://img.shields.io/badge/Public%20Speaking-Experience-red?style=for-the-badge" />
-
-<img src="https://img.shields.io/badge/Community-Service-orange?style=for-the-badge" />
-
+<p align="center">
+  <img src="https://img.shields.io/badge/TCF-Senior%20Volunteer-success?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Public%20Speaking-Experience-orange?style=for-the-badge" />
 </p>
 
 ---
 
-# 🧭 Professional Direction
+# 🚀 Current Mission
 
-```python
-profile = {
-    "name": "Abdul Momin",
-    "current_degree": "BS Accounting & Finance",
-    "university": "FAST NUCES Islamabad",
-    "previous_background": "Computer Science",
-    "career_interest": "Financial Technology",
-    "experience": [
-        "Community Service",
-        "Volunteering",
-        "Public Speaking"
-    ],
-    "activities": [
-        "FAST Community Service Society",
-        "NasCon",
-        "NUST NLF 5.0"
-    ],
-    "goal": "Build a career connecting finance, technology and innovation."
-}
-
-print("Learning today to help build the financial solutions of tomorrow.")
+```text
+Learn
+  ↓
+Build
+  ↓
+Practice
+  ↓
+Create Projects
+  ↓
+Develop AI Skills
+  ↓
+Build a Strong Portfolio
+  ↓
+Prepare for Graduate Study
+  ↓
+MS Artificial Intelligence 🇺🇸
 ```
 
 ---
 
 # ✨ Personal Motto
 
-> **Learn continuously. Grow consistently. Create meaningful impact.**
+> **Learn continuously. Build consistently. Think intelligently. Create impact.**
 
 ---
 
 <p align="center">
-  <b>💰 Finance • 💻 Technology • 🚀 Innovation • 🤝 Community</b>
+  <b>🤖 Artificial Intelligence • 📊 Data • 💰 Finance • 💻 Technology</b>
 </p>
 
 <p align="center">
-  ⭐ Thanks for visiting my profile!
+  <b>Building my path from Accounting & Finance to Artificial Intelligence.</b>
+</p>
+
+<br>
+
+<p align="center">
+  ⭐ Thanks for visiting my GitHub profile!
 </p>
